@@ -72,6 +72,8 @@ Participei da construção de templates configuráveis, campos condicionais, das
 | Projeto | O que representa na minha evolução |
 |---|---|
 | ⚔️ **[IcarusRPG](https://github.com/IcaroFranca/IcarusRPG)** | Sistema modular em Java com combate, habilidades, economia, internacionalização e CI |
+| 🌄 **[IcarusBiomes](https://github.com/IcaroFranca/IcarusBiomes)** | Datapack de biomas customizados pro Minecraft, dados JSON e depuração de comportamento de jogo |
+| 📦 **[IcarusChests](https://github.com/IcaroFranca/IcarusChests)** | Plugin de armazenamento em Java, integração de biblioteca externa e sincronização em ambiente multiplayer |
 | 🛒 **[React Commerce](https://github.com/IcaroFranca/ProjetoReactCommerce)** | Componentes reutilizáveis, TypeScript, estado e responsividade |
 | 📍 **[Busca CEP](https://github.com/IcaroFranca/ProjetoBuscaCEP)** | Consumo de API e separação entre models, services e controllers |
 | 🍲 **[Icarus Recipes](https://icarofranca.github.io/ProjetoReceitas)** | Semântica, composição visual, CSS e GitHub Pages |
