@@ -14,12 +14,15 @@ def tom(c, passo):
 
 class Iso:
     """x desce para a direita, y desce para a esquerda, z sobe. (ox, oy) é onde fica o ponto (0, 0, 0)."""
-    def __init__(s, im, ox, oy): s.im, s.d, s.ox, s.oy = im, ImageDraw.Draw(im), ox, oy
+    def __init__(s, im, ox, oy, reg=None): s.im, s.d, s.ox, s.oy, s.reg = im, ImageDraw.Draw(im), ox, oy, reg      # reg: lista onde os volumes são anotados, na ordem em que são pintados
     def p(s, x, y, z=0): return s.ox + x - y, s.oy + (x + y) / 2 - z
+    def anota(s, nome, *v):
+        if s.reg is not None: s.reg.append((nome, *v))
     def _col(s, X, a, b, c):
         if 0 <= X < s.im.width and b >= a: s.d.line((X, a, X, b), fill=c)
     def caixa(s, x, y, z, w, d, h, cor, contorno=True, topo=None, lados=None):
         x, y, z, w, d, h = (round(v) for v in (x, y, z, w, d, h)); c = rgb(cor) if isinstance(cor, str) else cor
+        s.anota('caixa', x, y, z, w, d, h)
         t = rgb(topo) if topo else tom(c, 1); L = rgb(lados) if lados else c; e, r, luz = L, tom(L, -1.35), tom(t, 1); k = CONTORNO if contorno is True else contorno
         X0 = s.ox + x - y - d; oy = s.oy
         for i in range(w + d):

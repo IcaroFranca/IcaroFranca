@@ -1,6 +1,6 @@
 """Gera as imagens do perfil (assets/). Uso: python animacao/gerar.py [caminho] [estoque] [ferramentas]
 
-Só precisa de Python e Pillow. Tudo é desenhado em 282 px de largura e ampliado 3 vezes, sem suavizar.
+Só precisa de Python, Pillow e numpy. Tudo é desenhado em 282 px de largura e ampliado 3 vezes, sem suavizar.
 Para atualizar os números, edite PAV (parque.py), MESES e TOTAIS (estoque.py).
 Antes de gravar, cada quadro do personagem passa pelas provas de provas.py: se um só falhar, nada é gravado.
 Fumaça: efeito "poof" da pixelfx (github.com/patch-gg/pixelfx, licença MIT).

@@ -115,5 +115,5 @@ def capa(a, n):
 
 def filme():
     a = Ator(*PARADAS[0]); sgc(a); a.marca('vai1'); a.anda(PARADAS[1]); a.marca('para2'); a.marcas['chega2'] = a.marcas['vai1'] + 1 + len(viagem(0)); portal(a); a.marca('vai2')
-    a.anda((218, 92), (234, 108), (234, 206), (254, 226), PARADAS[2]); a.marca('para3'); focco(a); a.marca('vai3')
+    a.anda((218, 92), (229, 103), (229, 211), (244, 226), PARADAS[2]); a.marca('para3'); focco(a); a.marca('vai3')
     a.anda((274, 238), PARADAS[3]); a.marca('para4'); sgq(a); a.marca('vai4'); a.marcas['chega5'] = a.marcas['anda4'] + 1 + len(viagem(3)); a.anda((426, 238), (442, 254), PARADAS[4]); a.marca('para5'); financeiro(a); return a.firma_bracos()
