@@ -156,7 +156,7 @@ def abertura():
     pin = [((OX + X + 66 - Y - 60 - x0) / E, (OY + (X + 66 + Y + 60) / 2 - 20 - y0) / E) for _, X, Y, *_r in PAV]; a = ator_da_capa()
     def quadro(f):
         im = mini.copy(); d = ImageDraw.Draw(im); t = f / FPS
-        for i, ch in enumerate('ICARO'): h1, s1 = pulo_letra(t, .3 + i * .07, 5) if f > 0 else (0, 1); titulo(im, 12 + i * 18, 37, ch, 3, h1, s1, ('#fffaf0', '#ffe9a3', '#2b2030'))
+        for i, ch in enumerate('ÍCARO'): h1, s1 = pulo_letra(t, .3 + i * .07, 5) if f > 0 else (0, 1); titulo(im, 12 + i * 18, 37, ch, 3, h1, s1, ('#fffaf0', '#ffe9a3', '#2b2030'))
         for l, nome in enumerate(('FERREIRA', 'FRANÇA')): [titulo(im, 12 + i * 12, 58 + l * 19, ch, 2, *(pulo_letra(t, .5 + l * .2 + i * .05, 3) if f > 0 else (0, 1)), ('#fffaf0', '#fffaf0', '#2b2030')) for i, ch in enumerate(nome)]
         texto(im, 12, 91, 'DESENVOLVEDOR', 'tinta_'); texto(im, 12, 102, 'FULL STACK JÚNIOR', 'tinta_')
         s = (f - 40) / 46; u = suave(clamp(s)); X, Y, _ = na_rota(724 * u); X, Y = round((OX + X - Y - x0) / E), round((OY + (X + Y) / 2 - 12 - y0) / E)   # o pedido percorre o mapa

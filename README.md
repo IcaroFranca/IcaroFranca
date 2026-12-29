@@ -1,4 +1,4 @@
-<h1 align="center">Icaro Ferreira França</h1>
+<h1 align="center">Ícaro Ferreira França</h1>
 
 <p align="center">
 Desenvolvedor full stack júnior em Goiânia. Faço sistemas internos para uma indústria.
@@ -9,7 +9,7 @@ Desenvolvedor full stack júnior em Goiânia. Faço sistemas internos para uma i
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/caminho.png" />
   <source type="image/webp" srcset="assets/caminho.webp" />
-  <img width="100%" src="assets/caminho.gif" alt="Filme curto em pixel art isométrico. Icaro acompanha um pedido por uma esteira com cinco paradas. No SGC, ele arremessa a planilha, aperta um botão e a prensa a transforma em pedido. No Portal, abre o chamado no tablet e o pedido vira projeto. Na FoccoAPI, digita um comando e espera o ERP responder. No SGQ, puxa a alavanca, a caixa vira uma cadeira e ele confere tudo com uma lupa. No Financeiro, a cadeira sai de caminhão, as barras da DRE sobem e ele comemora" />
+  <img width="100%" src="assets/caminho.gif" alt="Filme curto em pixel art isométrico. Ícaro acompanha um pedido por uma esteira com cinco paradas. No SGC, ele arremessa a planilha, aperta um botão e a prensa a transforma em pedido. No Portal, abre o chamado no tablet e o pedido vira projeto. Na FoccoAPI, digita um comando e espera o ERP responder. No SGQ, puxa a alavanca, a caixa vira uma cadeira e ele confere tudo com uma lupa. No Financeiro, a cadeira sai de caminhão, as barras da DRE sobem e ele comemora" />
 </picture>
 
 ## O caminho de um pedido
@@ -72,7 +72,7 @@ Lê os lançamentos do ERP, monta a DRE e o fluxo de caixa, concilia os extratos
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/estoque.png" />
   <source type="image/webp" srcset="assets/estoque.webp" />
-  <img width="100%" src="assets/estoque.gif" alt="Gráfico em pixel art isométrico. Icaro empurra um carrinho, e as caixas saltam dele para um palete em cada mês de 2026. Cada caixa vale 25 contribuições. Total de 3.265 contribuições em 2026, 2.683 commits desde 2024 e 591 PRs integrados. Os valores de cada mês estão no texto abaixo" />
+  <img width="100%" src="assets/estoque.gif" alt="Gráfico em pixel art isométrico. Ícaro empurra um carrinho, e as caixas saltam dele para um palete em cada mês de 2026. Cada caixa vale 25 contribuições. Total de 3.265 contribuições em 2026, 2.683 commits desde 2024 e 591 PRs integrados. Os valores de cada mês estão no texto abaixo" />
 </picture>
 
 Cada caixa vale 25 contribuições no GitHub. Foram **3.265 em 2026**, contra 33 no ano anterior.
